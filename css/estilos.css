@@ -1,0 +1,663 @@
+    *{margin:0; padding:0;}	
+	
+/***Codigos Padrões***/
+
+    body{
+       font-size:12px;
+	   font-family:Verdana, Arial, Helvetica, sans-serif;
+	   color:#000;
+	   background:url(../imagens/bg_body.jpg) repeat;
+    }
+
+	span{
+	display:none;	
+	}
+
+	h1 {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 15px;
+	color: #000;
+	font-weight:normal;
+	}
+
+	h2 {
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-size:14px;
+	color:#0030;
+	font-weight:normal;
+	}
+
+	h3 {
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-size:12px;
+	color:#000;
+	font-weight:normal;
+	}
+
+	h4 {
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-size:10px;
+	color:#000;
+	font-weight:normal;
+	}
+	
+	#principal{
+	width:800px;
+	height:450px;
+	margin:0 auto;
+	vertical-align:middle;
+	}
+	
+	#cabecalho{
+	width:796px;
+	height:116px;
+	background:url(../imagens/topocabecalho.jpg);
+	padding:2px;
+	}
+	
+	#fundocolunas{
+	width:800px;
+	height:450px;
+	margin:0 auto;
+	}
+	
+	#colunaunica{
+	width:796px;
+	float:right;
+	padding:2px;
+	background-color:#fff;
+	}
+	
+	#colunadir{
+	width:450px;
+	height:450px;
+	float:right;
+	background-color:#fff;
+	}
+	
+	#colunaesq{
+	width:146px;
+	height:456px;
+	float:left;
+	padding:2px;
+	background-color:#fff;
+	}
+	
+	.checkbox, .radio {
+  	width: 25px;
+  	height: 25px;
+	}
+	
+/************** Login *****************************/
+
+	#boxlogin{
+	width:800px;
+	height:450px;
+	border:3px #006699 double;
+	margin:0 auto;
+	margin-top:20px;
+	background-color:#FFFFFF;
+	}
+	
+	#logologin{
+	width:800px;
+	height:120px;
+	float:left;
+	background:url(../imagens/topocabecalho.jpg) no-repeat;
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-size:16px;
+	font-weight:bold;
+	color:#006699;
+	text-align:center;
+	padding-bottom:30px;
+	}
+	
+	#titulobox{
+	font-size:20px;
+	font-weight:bold;
+	text-align:center;
+	color:#006699;
+	padding-bottom:10px;
+	}
+	
+	#userlogin{
+	width:800px;
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-size:16px;
+	font-weight:bold;
+	color:#006699;
+	float:left;
+	text-align:center;
+	padding-top:20px;
+	}
+	
+	#usersenha{
+	width:800px;
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-size:16px;
+	font-weight:bold;
+	color:#006699;
+	float:left;
+	text-align:center;
+	padding-top:20px;
+	}
+	
+	#botaosubmit{
+	width:800px;
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-size:16px;
+	font-weight:bold;
+	color:#006699;
+	float:left;	
+	text-align:center;
+	padding-top:20px;
+	}	
+
+/************** Coluna Direita ********************/	
+
+	
+/************** Coluna Esquerda ********************/
+	#menuoptions{
+	width:100%;
+	background:#003366;
+	margin-top:1px;
+	font-size:12px;
+	text-decoration:none;	
+	}
+	
+	#menuoptions a{
+	font-size:12px;
+	color:#fff;
+	text-decoration:none;
+	}
+	
+/************** Formulario Cadastro *******/
+
+	#formcadastro{
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-size:12px;
+	color:#006699;
+	padding-top:5px;
+	padding-left:5px;
+	padding-bottom:5px;
+	text-align:justify;
+	}
+	#topoformcadastro{
+	font-size:20px;
+	font-weight:bold;
+	color:#990000;
+	padding-left:5px;
+	padding-bottom:10px;
+	}
+	#input_cadastro{
+	font-size:18px;
+	padding-top:30px;
+	font-weight:bold;
+	}
+	#img_cadastro{
+	padding-bottom:8px;
+	font-weight:bold
+	}
+	#descricao_cadastro{
+	padding-bottom:8px;
+	font-weight:bold
+	}
+	#submit_cadastro{
+	padding-top:30px;
+	padding-bottom:8px;
+	font-weight:bold
+	}
+	
+/************** Listagem ******************/
+	
+	#topolistitem{
+	font-size:16px;
+	font-weight:bold;
+	color:#990000;
+	padding-left:10px;
+	padding-bottom:10px;
+	}
+	
+	#list_item{
+	width:100%;
+	height:70px;
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-size:10px;
+	color:#006699;
+	padding-top:5px;
+	padding-left:5px;
+	padding-bottom:5px;
+	text-align:justify;
+	border-bottom:1px dotted #999999;
+	}
+	#txtlistitem{}
+	#imglistitem{}
+	#titulolistitem{
+	font-size:12px;
+	font-weight:bold;
+	}
+	#editlistitem{}
+	
+/************** Pagina Garcom *************/
+
+	#boxnomeatendente{
+	width:496px;
+	height:80px;
+	float:left;
+	padding:5px;
+	}
+	
+	.titulos{
+	font-size:14px;
+	color:#006699;
+	font-weight:bold;
+	}
+	
+	.nomefunc{
+	font-size:12px;
+	color:#333333;
+	}
+	
+	#imggarcom{
+	width:80px;
+	height:80px;
+	float:left;
+	background-color:#003366;
+	margin-right:10px;
+	}
+	
+	#boxmesas{
+	width:300px;
+	height:390px;
+	float:left;
+	background:#F0F0F0;
+	overflow-y:scroll;
+    overflow-x:hidden;
+	}
+	
+	.tit_mesa{
+	font-size:14px;
+	color:990000;
+	font-weight:bold;
+	padding:5px;
+	}
+	
+	#listmesa{
+	width:300px;
+	font-size:12px;
+	color:#006699;
+	float:left;
+	margin-top:5px;
+	vertical-align:middle;
+	}
+	
+	#listmesa a{
+	width:300px;
+	font-size:14px;
+	text-decoration:none;
+	color:#006699;
+	float:left;
+	margin-top:5px;
+	vertical-align:middle;
+	}
+	
+	#imgmesa{
+	width:30px;
+	height:30px;
+	float:left;
+	background-color:#003366;
+	margin-left:10px;
+	}
+		
+	#listmesauso{
+	width:300px;
+	font-size:12px;
+	color:#990000;
+	float:left;
+	margin-top:5px;
+	vertical-align:middle;
+	}
+	
+	#listmesauso a{
+	width:300px;
+	font-size:12px;
+	text-decoration:none;
+	color:#990000;
+	float:left;
+	margin-top:5px;
+	vertical-align:middle;
+	}
+	
+	#imgmesauso{
+	width:30px;
+	height:30px;
+	float:left;
+	background-color:#990000;
+	margin-left:10px;
+	}
+	
+	#listmesaliv{
+	width:300px;
+	font-size:12px;
+	color:#006600;
+	float:left;
+	margin-top:5px;
+	vertical-align:middle;
+	}
+	
+	#imgmesaliv{
+	width:30px;
+	height:30px;
+	float:left;
+	background-color:#006600;
+	margin-left:10px;
+	}
+	
+	#boxclientes{
+	width:294px;
+	height:390px;
+	float:right;
+	background:#F0F0F0;
+	overflow-y:scroll;
+    overflow-x:hidden;
+	}
+	
+	#boxpratopronto{
+	width:600px;
+	height:100px;
+	float:left;
+	background:#F0F0F0;
+	overflow-y:scroll;
+    overflow-x:hidden;
+	}
+	
+	#botaook{
+	width:300px;
+	font-size:14px;
+	text-decoration:none;
+	text-align:center;
+	color:#006699;
+	float:right;
+	margin-top:5px;
+	vertical-align:middle;
+	}
+	
+	#boxtopogar{
+	width:590px;
+	height:50px;
+	float:left;
+	padding:5px;
+	}
+	
+	.titgar{
+	font-size:14px;
+	color:#006699;
+	font-weight:bold;
+	}
+	
+	.nomegar{
+	font-size:12px;
+	color:#333333;
+	float:left;
+	padding-left:10px;
+	}
+	
+	#imgpedgar{
+	width:50px;
+	height:50px;
+	float:left;
+	background-color:#003366;
+	margin-right:5px;
+	}
+	
+	#garopttop{
+	width:590px;
+	height:20px;
+	float:left;
+	background:#F0F0F0;
+	overflow:hidden;
+	text-align:center;
+	vertical-align:bottom;
+	margin-bottom:5px;
+	color:#333333;
+	font-weight:bold;
+	font-size:14px;
+	}
+	
+	#garcol1{
+	width:195px;
+	height:390px;
+	float:left;
+	background:#F0F0F0;
+	overflow-y:scroll;
+    overflow-x:hidden;
+	margin-right:2px;
+	}
+	
+	#garcol2{
+	width:195px;
+	height:390px;
+	float:left;
+	background:#F0F0F0;
+	overflow-y:scroll;
+    overflow-x:hidden;
+	margin-right:2px;
+	}
+	
+	#garcol3{
+	width:195px;
+	height:390px;
+	float:left;
+	background:#F0F0F0;
+	overflow-y:scroll;
+    overflow-x:hidden;
+	margin-right:2px;
+	}
+	
+	#boxlistcardapio{
+	width:195px;
+	float:left;
+	margin-bottom:2px;
+	}
+	
+	#boxflashpedidos{
+	width:596px;
+	height:400px;
+	float:left;
+	margin:0 auto;
+	text-align:center;
+	font-size:18px;
+	font-weight:bold;
+	}
+	
+/************** Pagina Recepcao	***********/
+	#boxrecepcao{
+	width:280px;
+	height:80px;
+	float:left;
+	padding:5px;
+	}
+
+	#listclirecep{
+	width:790px;
+	height:200px;
+	float:left;
+	margin:0 auto;
+	background-color:#F0F0F0;
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-size:14px;
+	color:#333333;
+	overflow:auto;
+	}
+	
+	.titrecep{
+	font-size:14px;
+	font-weight:bold;
+	color:#006699;
+	}
+	
+	.titcardrecep{
+	font-size:14px;
+	font-weight:bold;
+	color:#006699;
+	}
+	
+	.cardrecep{
+	width:220px;
+	font-size:20px;
+	padding-left:20px;
+	padding-bottom:5px;
+	background:#FFF;
+	}
+	
+	#botaocardok{
+	width:300px;
+	font-size:14px;
+	text-decoration:none;
+	text-align:center;
+	color:#006699;
+	float:left;
+	margin-top:5px;
+	vertical-align:middle;
+	}
+	
+	.clirecep{
+	width:750px;
+	font-size:20px;
+	padding-left:20px;
+	padding-bottom:5px;
+	background:#FFF;
+	}
+	
+	.clirecep2{
+	width:750px;
+	font-size:20px;
+	padding-left:20px;
+	padding-bottom:5px;
+	background:#E6F2FF;
+	}
+	
+	#btnewclirecep{
+	width:270px;
+	height:30px;
+	text-align:right;
+	padding:10px;
+	float:right;
+	margin:0 auto;
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-size:12px;
+	color:#333333;
+	}
+	
+	#codcardrecep{
+	width:250px;
+	float:left;
+	margin:0 auto;
+	background-color:#F0F0F0;
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-size:12px;
+	color:#333333;
+	}
+	
+	#cli_busca{
+	width:230px;
+	height:80px;
+	background-color:#EFEFEF;
+	font-size:18px;
+	font-weight:bold;
+	float:right;
+	}
+	
+	#cli_preco{
+	width:150px;
+	height:80px;
+	background-color:#990000;
+	font-size:14px;
+	color:#FFFFFF;
+	text-align:center;
+	font-weight:bold;
+	float:left;
+	}
+	
+	.precoent{
+	font-size:24px;
+	font-weight:bold;
+	text-align:center;
+	}
+	
+/************** Pagina Cozinha ************/
+
+	#boxpedidos{
+	width:796px;
+	height:300px;
+	float:left;
+	margin:0 auto;
+	overflow:auto;
+	}
+	#listpedcoz{
+	width:750px;
+	font-size:18px;
+	color:#303030;
+	float:left;
+	margin-top:5px;
+	vertical-align:middle;
+	background:#E6F2FF;
+	}
+	#listpedcoz2{
+	width:750px;
+	font-size:18px;
+	color:#303030;
+	float:left;
+	margin-top:5px;
+	vertical-align:middle;
+	background:#FFF;
+	}
+
+/************** Pagina Caixa **************/
+
+	#listconta{
+	width:596px;
+	height:390px;
+	float:left;
+	background:#F0F0F0;
+	overflow:auto;
+	margin-right:2px;
+	}
+	
+	.listproconta{
+	width:596px;
+	float:left;
+	margin-bottom:2px;
+	border-bottom:1px #666666 dashed;
+	}
+	
+	.listpreconta{
+	float:right;
+	margin-bottom:2px;	
+	}
+	
+	#totalconta{
+	font-size:12px;
+	color:#990000;
+	font-weight:bold;
+	float:right;
+	}
+	
+	#boxbtfechamento{
+	width:100px;
+	height:30px;
+	float:right;
+	border:0;
+	}
+
+/************** Rodapé ********************/
+	#rodape{
+	width:100%;
+	float:left;
+	background-color:#fff;
+	text-align:center;
+	font-size:10px;
+	color:#001346;
+	font-weight:bold;
+	}
+	

@@ -1,0 +1,697 @@
+-- phpMyAdmin SQL Dump
+-- version 2.10.1
+-- http://www.phpmyadmin.net
+-- 
+-- Servidor: localhost
+-- Tempo de Geração: Mar 02, 2013 as 01:14 PM
+-- Versão do Servidor: 5.0.45
+-- Versão do PHP: 5.2.5
+
+SET SQL_MODE="NO_AUTO_VALUE_ON_ZERO";
+
+-- 
+-- Banco de Dados: `underground`
+-- 
+
+-- --------------------------------------------------------
+
+-- 
+-- Estrutura da tabela `administrador`
+-- 
+
+CREATE TABLE `administrador` (
+  `id_admin` int(11) NOT NULL auto_increment,
+  `login` varchar(20) NOT NULL,
+  `senha` varchar(20) NOT NULL,
+  PRIMARY KEY  (`id_admin`)
+) ENGINE=InnoDB  DEFAULT CHARSET=utf8 AUTO_INCREMENT=2 ;
+
+-- 
+-- Extraindo dados da tabela `administrador`
+-- 
+
+INSERT INTO `administrador` (`id_admin`, `login`, `senha`) VALUES 
+(1, 'robertogmj', 'admin');
+
+-- --------------------------------------------------------
+
+-- 
+-- Estrutura da tabela `cartao`
+-- 
+
+CREATE TABLE `cartao` (
+  `id_cartao` int(11) NOT NULL auto_increment,
+  `codigo_cartao` varchar(50) NOT NULL,
+  PRIMARY KEY  (`id_cartao`)
+) ENGINE=InnoDB  DEFAULT CHARSET=utf8 AUTO_INCREMENT=201 ;
+
+-- 
+-- Extraindo dados da tabela `cartao`
+-- 
+
+INSERT INTO `cartao` (`id_cartao`, `codigo_cartao`) VALUES 
+(1, '001'),
+(2, '002'),
+(3, '003'),
+(4, '004'),
+(5, '005'),
+(6, '006'),
+(7, '007'),
+(8, '008'),
+(9, '009'),
+(10, '010'),
+(11, '011'),
+(12, '012'),
+(13, '013'),
+(14, '014'),
+(15, '015'),
+(16, '016'),
+(17, '017'),
+(18, '018'),
+(19, '019'),
+(20, '020'),
+(21, '021'),
+(22, '022'),
+(23, '023'),
+(24, '024'),
+(25, '025'),
+(26, '026'),
+(27, '027'),
+(28, '028'),
+(29, '029'),
+(30, '030'),
+(31, '031'),
+(32, '032'),
+(33, '033'),
+(34, '034'),
+(35, '035'),
+(36, '036'),
+(37, '037'),
+(38, '038'),
+(39, '039'),
+(40, '040'),
+(41, '041'),
+(42, '042'),
+(43, '043'),
+(45, '045'),
+(46, '046'),
+(47, '047'),
+(48, '048'),
+(49, '049'),
+(50, '050'),
+(51, '051'),
+(52, '052'),
+(53, '053'),
+(54, '054'),
+(55, '055'),
+(56, '056'),
+(57, '057'),
+(58, '058'),
+(59, '059'),
+(60, '060'),
+(61, '061'),
+(62, '062'),
+(63, '063'),
+(64, '064'),
+(65, '065'),
+(66, '066'),
+(67, '067'),
+(68, '068'),
+(69, '069'),
+(70, '070'),
+(71, '071'),
+(72, '072'),
+(73, '073'),
+(74, '074'),
+(75, '075'),
+(76, '076'),
+(77, '077'),
+(78, '078'),
+(79, '079'),
+(80, '080'),
+(81, '081'),
+(82, '082'),
+(83, '083'),
+(84, '084'),
+(85, '085'),
+(86, '086'),
+(87, '087'),
+(88, '088'),
+(89, '089'),
+(90, '090'),
+(91, '091'),
+(92, '092'),
+(93, '093'),
+(94, '094'),
+(95, '095'),
+(96, '096'),
+(97, '097'),
+(98, '098'),
+(99, '099'),
+(100, '100'),
+(101, '101'),
+(102, '102'),
+(103, '103'),
+(104, '104'),
+(105, '105'),
+(106, '106'),
+(107, '107'),
+(108, '108'),
+(109, '109'),
+(110, '110'),
+(111, '111'),
+(112, '112'),
+(113, '113'),
+(114, '114'),
+(115, '115'),
+(116, '116'),
+(117, '117'),
+(118, '118'),
+(119, '119'),
+(120, '120'),
+(121, '121'),
+(122, '122'),
+(123, '123'),
+(124, '124'),
+(125, '125'),
+(126, '126'),
+(127, '127'),
+(128, '128'),
+(129, '129'),
+(130, '130'),
+(131, '131'),
+(132, '132'),
+(133, '133'),
+(134, '134'),
+(135, '135'),
+(136, '136'),
+(137, '137'),
+(138, '138'),
+(139, '139'),
+(140, '140'),
+(141, '141'),
+(142, '142'),
+(143, '143'),
+(144, '144'),
+(145, '145'),
+(146, '146'),
+(147, '147'),
+(148, '148'),
+(149, '149'),
+(150, '150'),
+(151, '151'),
+(152, '152'),
+(153, '153'),
+(154, '154'),
+(155, '155'),
+(156, '156'),
+(157, '157'),
+(158, '158'),
+(159, '159'),
+(160, '160'),
+(161, '161'),
+(162, '162'),
+(163, '163'),
+(164, '164'),
+(165, '165'),
+(166, '166'),
+(167, '167'),
+(168, '168'),
+(169, '169'),
+(170, '170'),
+(171, '171'),
+(172, '172'),
+(173, '173'),
+(174, '174'),
+(175, '175'),
+(176, '176'),
+(177, '177'),
+(178, '178'),
+(179, '179'),
+(180, '180'),
+(181, '181'),
+(182, '182'),
+(183, '183'),
+(184, '184'),
+(185, '185'),
+(186, '186'),
+(187, '187'),
+(188, '188'),
+(189, '189'),
+(190, '190'),
+(191, '191'),
+(192, '192'),
+(193, '193'),
+(194, '194'),
+(195, '195'),
+(196, '196'),
+(197, '197'),
+(198, '198'),
+(199, '199'),
+(200, '200');
+
+-- --------------------------------------------------------
+
+-- 
+-- Estrutura da tabela `cliente`
+-- 
+
+CREATE TABLE `cliente` (
+  `id_cliente` int(11) NOT NULL auto_increment,
+  `nome_cliente` varchar(100) NOT NULL,
+  `cel_cliente` varchar(20) NOT NULL,
+  `email_cli` varchar(100) NOT NULL,
+  `nasc_cli` date NOT NULL,
+  `sexo_cli` varchar(1) NOT NULL,
+  PRIMARY KEY  (`id_cliente`)
+) ENGINE=InnoDB  DEFAULT CHARSET=utf8 AUTO_INCREMENT=78 ;
+
+-- 
+-- Extraindo dados da tabela `cliente`
+-- 
+
+INSERT INTO `cliente` (`id_cliente`, `nome_cliente`, `cel_cliente`, `email_cli`, `nasc_cli`, `sexo_cli`) VALUES 
+(1, 'Roberto Goncalves', '22 92551768', 'robertogmj@gmail.com', '0000-00-00', 'M'),
+(2, 'ana barbieri', '2298786543', 'aninhabarbieri2@gmail.com', '0000-00-00', 'F'),
+(3, 'Marco Chalita', '81231892', 'marco.chalita@yahoo.com.br', '0000-00-00', 'M'),
+(4, 'rogerio britto', '2292193531', 'rogeriobritto@uol.com.br', '0000-00-00', 'M'),
+(5, 'Claudio Afo nso', '99228838', 'claudioamrc@yahoo.com.br', '0000-00-00', ''),
+(6, 'mike camariknha', '', '', '0000-00-00', ''),
+(7, 'Poliana S. Freitas', '99537687', 'polianasf@yahoo', '0000-00-00', 'F'),
+(8, 'mike machado', '2188429739', 'mikecamarinha@uol.com.br', '0000-00-00', 'M'),
+(9, 'Claudia Muylaert', '27240622', 'cmuylaert@yahoo', '0000-00-00', 'F'),
+(10, 'Betina Brito', '92218860', 'bmbritto@uol.com.br', '0000-00-00', 'F'),
+(11, 'angelo breda escudine', '2288068258', 'adescudine@gmail.com', '0000-00-00', 'M'),
+(12, 'Luciana Barbosa', '81263098', 'santosbarbosa.luciana@gmail', '0000-00-00', 'F'),
+(13, 'leonardo nominato', '2299844770', 'leotrinomi2@gmail.cm', '0000-00-00', 'M'),
+(14, 'frederico mansur', '2299195454', 'fredtelhada@hotmail.com', '0000-00-00', 'M'),
+(15, 'roberto santos', '2299828141', 'vogel_301@hotmail.com', '0000-00-00', 'M'),
+(16, 'beatriz siqueira', '', '', '0000-00-00', 'F'),
+(17, 'diogo miquelito', '2299790251', 'dmiquelito@hotmail.com', '0000-00-00', 'M'),
+(18, 'maricio martins', '2281264773', 'mauricio.martins@grupompe.com.br', '0000-00-00', ''),
+(19, 'joao jose quintino', '2298416566', 'joaojoseqb@globo.com', '0000-00-00', ''),
+(20, 'Manuela Portugal', '98117018', 'manuelaport@yahoo.com.br', '0000-00-00', 'F'),
+(21, 'antonio marcos souto de azevedo', '2299964791', 'amoreira35@bol.com', '0000-00-00', 'M'),
+(22, 'andrea moreira araujo de azevedo', '2298212500', 'andreamoreira35@hotmail.com', '0000-00-00', 'F'),
+(23, 'gisela cabral schiavo', '2298185124', 'giselacabraladv@hotmail.com', '0000-00-00', 'F'),
+(24, 'maria valeria monteiro', '2298340987', 'valeriamarins32@hotmail.com', '0000-00-00', 'F'),
+(25, 'mariana marins monteiro', '2299910347', 'marianamarins17@hotmail.com', '0000-00-00', 'F'),
+(26, 'jose renato de abreu machado', '2298441747', 'jrebatoam@yahoo.com.br', '0000-00-00', 'M'),
+(27, 'jose carlos ferreira monteiro', '2288264274', '', '0000-00-00', 'M'),
+(28, 'fabio luiz fagundes', '2298120114', 'fagundes@censanet.com.br', '0000-00-00', 'M'),
+(29, 'fabio luiz fagundes', '2298120114', 'fagundes@censanet.com.br', '0000-00-00', 'M'),
+(30, 'fabio luiz fagundes', '2298120114', 'fagundes@censanet.com.br', '0000-00-00', 'M'),
+(31, 'alfredo thomaz', '2298959846', 'mothomaz2006@yahoo.com.br', '0000-00-00', 'M'),
+(32, 'adriana tholmaz', '2299834047', 'mothomaz2006@yahoo.com.br', '0000-00-00', 'F'),
+(33, 'luciana ferreira', '2288080040', 'lf.fagundes@gmail.com', '0000-00-00', 'F'),
+(34, 'fagner das  neves', '2292169486', 'arq.dasneves@gmail.com', '0000-00-00', 'M'),
+(35, 'neila rodrigues riscado', '2227231139', 'nrtriscado@gmail.colm', '0000-00-00', 'F'),
+(36, 'jose narciso riscado', '2227231139', 'riscado.jn@gail.com', '0000-00-00', 'M'),
+(37, 'munr barreto', '2299195049', 'munirbbatera@gmailcom', '0000-00-00', ''),
+(38, 'frederico almeida', '2292770134', 'fredericojb@yahoo.com.br', '0000-00-00', 'M'),
+(39, 'francisco almeida', '219950526', 'arquitetura@chicoalmeida.com.br', '0000-00-00', 'M'),
+(40, 'durval queiroz', '2281121315', 'durvalqueiroz@yahoo.com.br', '0000-00-00', 'M'),
+(41, 'Paula Amorim', '99896055', 'paullasg@hotmail.com', '0000-00-00', 'F'),
+(42, 'thiago felisberto', '2298288931', 'felisberto100@yahoo.com.br', '0000-00-00', 'M'),
+(43, 'na paula costa', '2297190019', '', '0000-00-00', 'F'),
+(44, 'Larissa Miranda', '99999532', 'lmirandasa@gmail.c', '0000-00-00', 'F'),
+(45, 'ana paula costa', '2298190019', '', '0000-00-00', 'F'),
+(46, 'ana luisa nunes', '2298285996', 'acavalcantenunes@gmail.com', '0000-00-00', 'F'),
+(47, 'priscilla da cunha lopes', '2299540100', 'p-cunha-lopes@bol.com.br', '0000-00-00', 'F'),
+(48, 'rogerio venancio', '2299812907', 'rogeriovenancio@uol.com.br', '0000-00-00', 'M'),
+(49, 'gabriela albernaz', '2299363756', 'gabialbernaz@yahoo.com.br', '0000-00-00', 'F'),
+(50, 'diogo oliveira', '2281516953', 'diogo.oliveira_ecologus@llx.com.br', '0000-00-00', 'M'),
+(51, 'thiagok oliveira', '2798520776', '', '0000-00-00', 'M'),
+(52, 'andressa lovatto', '2792557727', '', '0000-00-00', 'F'),
+(53, 'glauce magalhaes', '2299446528', 'glaucebio@yahoo.com.br', '0000-00-00', 'F'),
+(54, 'luisa gomes', '2299949381', 'lululovecat@hotmail.com', '0000-00-00', 'F'),
+(55, 'vladmir senrq', '2297063725', '', '0000-00-00', 'M'),
+(56, 'gustavo malk', '2281361860', '', '0000-00-00', 'M'),
+(57, 'janaina bessa', '3391995052', '', '0000-00-00', 'F'),
+(58, 'caio paes', '2297339013', '', '0000-00-00', 'M'),
+(59, 'joao victor vieira', '2227316381', '', '0000-00-00', 'M'),
+(60, 'gustavo dangelo', '2299898996', '', '0000-00-00', 'M'),
+(61, 'israel esquef', '2281286718', 'iesquef@gmail.com', '0000-00-00', 'M'),
+(62, 'jose  henrique  meireles', '2288174258', 'jh.meireles@gmail.com', '0000-00-00', 'M'),
+(63, 'julio crespo', '2281259178', 'juliocesarcrespo@bol.com.br', '0000-00-00', 'M'),
+(64, 'marcos vinicius barcelos', '2299741866', '', '0000-00-00', 'M'),
+(65, 'vinicius crespo', '2298160417', '', '0000-00-00', 'M'),
+(66, 'marcelo cretton', '2292051713', '', '0000-00-00', 'M'),
+(67, 'cintia amim', '2288092127', '', '0000-00-00', 'F'),
+(68, 'sandra santos', '2299556246', '', '0000-00-00', 'F'),
+(69, 'gustavo santos', '2299556246', '', '0000-00-00', 'M'),
+(70, 'francisco carlos mansur', '2298188482', '', '0000-00-00', 'M'),
+(71, 'mirella queiroz', '2899040195', '', '0000-00-00', 'F'),
+(72, 'lais cavalcante', '22', '', '0000-00-00', 'F'),
+(73, 'thiago carvalho', '2299130001', '', '0000-00-00', 'M'),
+(74, 'rosely abreu', '2298759323', '', '0000-00-00', 'F'),
+(75, 'maria eduarda caetano', '2299428573', '', '0000-00-00', 'F'),
+(76, 'raisa almeida', '2298386606', '', '0000-00-00', 'F'),
+(77, 'ivo said', '2298789989', '', '0000-00-00', 'M');
+
+-- --------------------------------------------------------
+
+-- 
+-- Estrutura da tabela `consumo`
+-- 
+
+CREATE TABLE `consumo` (
+  `id_consumo` int(11) NOT NULL auto_increment,
+  `id_pedido` int(11) NOT NULL,
+  `qtd_produto` int(11) NOT NULL,
+  `id_produto` int(11) NOT NULL,
+  `valor_produto` decimal(6,2) NOT NULL,
+  `id_status` int(11) NOT NULL,
+  PRIMARY KEY  (`id_consumo`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 AUTO_INCREMENT=1 ;
+
+-- 
+-- Extraindo dados da tabela `consumo`
+-- 
+
+
+-- --------------------------------------------------------
+
+-- 
+-- Estrutura da tabela `consumofechado`
+-- 
+
+CREATE TABLE `consumofechado` (
+  `id_consumo` int(11) NOT NULL auto_increment,
+  `id_pedido` int(11) NOT NULL,
+  `id_produto` int(11) NOT NULL,
+  `valor_produto` decimal(6,2) NOT NULL,
+  PRIMARY KEY  (`id_consumo`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 AUTO_INCREMENT=1 ;
+
+-- 
+-- Extraindo dados da tabela `consumofechado`
+-- 
+
+
+-- --------------------------------------------------------
+
+-- 
+-- Estrutura da tabela `funcionario`
+-- 
+
+CREATE TABLE `funcionario` (
+  `id_funcionario` int(11) NOT NULL auto_increment,
+  `nome_funcionario` varchar(50) NOT NULL,
+  `id_cat_funcionario` int(11) NOT NULL,
+  `login` varchar(50) NOT NULL,
+  `senha` varchar(50) NOT NULL,
+  PRIMARY KEY  (`id_funcionario`)
+) ENGINE=InnoDB  DEFAULT CHARSET=utf8 AUTO_INCREMENT=15 ;
+
+-- 
+-- Extraindo dados da tabela `funcionario`
+-- 
+
+INSERT INTO `funcionario` (`id_funcionario`, `nome_funcionario`, `id_cat_funcionario`, `login`, `senha`) VALUES 
+(6, 'Maria Cristina Martins Sikolowski', 1, 'sikolowski', '0502'),
+(7, 'Rafael SimÃµes Mendes Oliveira', 1, 'rafasmo', '0901'),
+(8, 'Jeniffer Rangel Franca', 2, 'jeniffer', '9172'),
+(9, 'Remo Silva', 1, 'silva', '3007'),
+(10, 'Fillype Bahiense', 6, 'fillype', '0309'),
+(11, 'Cozinha', 3, 'cozinha', '1022'),
+(12, 'receptor', 4, 'receptor', '123456'),
+(13, 'Caixa', 2, 'caixa', '123456'),
+(14, 'garcom', 1, 'garcom', '123456');
+
+-- --------------------------------------------------------
+
+-- 
+-- Estrutura da tabela `funcionario_cats`
+-- 
+
+CREATE TABLE `funcionario_cats` (
+  `id_cat_funcionario` int(11) NOT NULL auto_increment,
+  `funcao_funcionario` varchar(50) NOT NULL,
+  PRIMARY KEY  (`id_cat_funcionario`)
+) ENGINE=InnoDB  DEFAULT CHARSET=utf8 AUTO_INCREMENT=7 ;
+
+-- 
+-- Extraindo dados da tabela `funcionario_cats`
+-- 
+
+INSERT INTO `funcionario_cats` (`id_cat_funcionario`, `funcao_funcionario`) VALUES 
+(1, 'GarÃ§om'),
+(2, 'Caixa'),
+(3, 'Cozinha'),
+(4, 'RecepÃ§Ã£o'),
+(5, 'Barman'),
+(6, 'Metre');
+
+-- --------------------------------------------------------
+
+-- 
+-- Estrutura da tabela `mesa`
+-- 
+
+CREATE TABLE `mesa` (
+  `id_mesa` int(11) NOT NULL auto_increment,
+  `num_mesa` int(11) NOT NULL,
+  `status` int(11) NOT NULL,
+  PRIMARY KEY  (`id_mesa`)
+) ENGINE=InnoDB  DEFAULT CHARSET=utf8 AUTO_INCREMENT=11 ;
+
+-- 
+-- Extraindo dados da tabela `mesa`
+-- 
+
+INSERT INTO `mesa` (`id_mesa`, `num_mesa`, `status`) VALUES 
+(1, 5, 0),
+(2, 1, 0),
+(3, 2, 0),
+(4, 3, 0),
+(5, 4, 0),
+(6, 6, 0),
+(7, 7, 0),
+(8, 8, 0),
+(9, 9, 0),
+(10, 10, 0);
+
+-- --------------------------------------------------------
+
+-- 
+-- Estrutura da tabela `pedido`
+-- 
+
+CREATE TABLE `pedido` (
+  `id_pedido` int(11) NOT NULL auto_increment,
+  `id_card` int(11) NOT NULL,
+  `id_cli` int(11) NOT NULL,
+  `id_mesa` int(11) NOT NULL,
+  `id_func` int(11) NOT NULL,
+  `status` int(11) NOT NULL,
+  PRIMARY KEY  (`id_pedido`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 AUTO_INCREMENT=1 ;
+
+-- 
+-- Extraindo dados da tabela `pedido`
+-- 
+
+
+-- --------------------------------------------------------
+
+-- 
+-- Estrutura da tabela `pedidofechado`
+-- 
+
+CREATE TABLE `pedidofechado` (
+  `id_fechado` int(11) NOT NULL auto_increment,
+  `id_pedido` int(11) NOT NULL,
+  `id_card` int(11) NOT NULL,
+  `id_cli` int(11) NOT NULL,
+  `id_mesa` int(11) NOT NULL,
+  `id_func` int(11) NOT NULL,
+  `totalconta` decimal(6,2) NOT NULL,
+  `fechado` datetime NOT NULL,
+  `id_caixa` int(11) NOT NULL,
+  PRIMARY KEY  (`id_fechado`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 AUTO_INCREMENT=1 ;
+
+-- 
+-- Extraindo dados da tabela `pedidofechado`
+-- 
+
+
+-- --------------------------------------------------------
+
+-- 
+-- Estrutura da tabela `produtos`
+-- 
+
+CREATE TABLE `produtos` (
+  `id_produto` int(11) NOT NULL auto_increment,
+  `nome_produto` varchar(200) NOT NULL,
+  `id_catproduto` int(11) NOT NULL,
+  `valor_produto` decimal(6,2) NOT NULL,
+  `img_produto` varchar(50) NOT NULL,
+  `descricao_produto` varchar(255) NOT NULL,
+  PRIMARY KEY  (`id_produto`)
+) ENGINE=InnoDB  DEFAULT CHARSET=utf8 AUTO_INCREMENT=108 ;
+
+-- 
+-- Extraindo dados da tabela `produtos`
+-- 
+
+INSERT INTO `produtos` (`id_produto`, `nome_produto`, `id_catproduto`, `valor_produto`, `img_produto`, `descricao_produto`) VALUES 
+(1, 'Mile End - TÃƒÂ¡bua de frios', 1, '21.90', 'sem_imagem.jpg', 'TÃƒÂ¡bua de frios'),
+(2, 'Pinner - Salada Caesars', 1, '24.90', 'sem_imagem.jpg', 'Salada Caesars'),
+(3, 'Stockwell - Mix', 1, '12.00', 'sem_imagem.jpg', 'Stockwell - Mix (amendoim, castanha e passas)'),
+(4, 'Alperton', 1, '18.90', 'sem_imagem.jpg', 'Bhajis de vegetais (bolinhos fritos com sementes de mostarda e de cominho, cenoura, gengibre e pimentas vermelhas ralados)'),
+(5, 'Arsenal', 1, '21.90', 'sem_imagem.jpg', 'Carpaccio de carne e torradas'),
+(6, 'Osterley', 1, '23.90', 'sem_imagem.jpg', 'Mix de linguiÃƒÂ§as flambadas na cachaÃƒÂ§a (trÃƒÂªs tipos de linguiÃƒÂ§as) '),
+(7, 'Kenton', 1, '19.90', 'sem_imagem.jpg', 'GurjÃƒÂµes de peixe (com molho tÃƒÂ¡rtaro ou rose)'),
+(8, 'Highgate', 1, '23.90', 'sem_imagem.jpg', 'Asas de frango com molho picante ou mostarda)'),
+(9, 'Old Street', 1, '24.90', 'sem_imagem.jpg', 'Aipim frito com carne seca'),
+(10, 'Baker Street', 1, '25.90', 'sem_imagem.jpg', 'Costela suÃƒÂ­na ao molho barbecue'),
+(11, 'Liverpool Street', 1, '24.90', 'sem_imagem.jpg', 'Kebabs de carne de porco com cogumelos'),
+(12, 'Greenford', 1, '16.90', 'sem_imagem.jpg', 'Batatas fritas com parmesÃƒÂ£o'),
+(13, 'Watford', 1, '21.90', 'sem_imagem.jpg', 'Batatas fritas com parmesÃƒÂ£o e calabresa'),
+(14, 'Stratford', 1, '17.90', 'sem_imagem.jpg', 'Batatas fritas com pimenta calabresa e cebola '),
+(15, 'Woodford', 1, '21.90', 'sem_imagem.jpg', 'Batatas fritas com bacon e cheddar'),
+(16, 'Tower hill', 3, '19.90', 'sem_imagem.jpg', 'Carne assada ao vinho branco (carne assada desfiada, temperada com vinho branco, azeite de oliva, gotas de molho inglÃƒÂªs, ovos cozidos, alface, tomate e fritas)'),
+(17, 'Silvertown', 3, '19.90', 'sem_imagem.jpg', 'Rosbife especial (pÃƒÂ£o, queijo parmesÃƒÂ£o ralado, alface americano, tomate, pimenta do reino e fritas)'),
+(18, 'Piccadilly Circus', 3, '19.90', 'sem_imagem.jpg', 'Aberto de frango grelhado agridoce (pÃƒÂ£o de forma, frango, mostarda escura, maionese especial, queijo gorgonzola, uvas, alface, tomate e fritas) '),
+(19, 'Fairlop', 3, '15.90', 'sem_imagem.jpg', 'Kani kama especial (pÃƒÂ£o fatiado, kani, cream cheese, agriÃƒÂ£o, cebola, cerejas picadas, alface, tomate e fritas) '),
+(20, 'Oxford Circus', 3, '15.90', 'sem_imagem.jpg', 'Pernil com fatias de abacaxi grelhado'),
+(21, 'Underground', 3, '19.90', 'sem_imagem.jpg', 'Hamburguer (100gr carne caseira, picles, cheddar, alface, tomate e fritas) '),
+(22, 'Underground Special', 3, '21.90', 'sem_imagem.jpg', '200gr carne caseira, cheddar, cebola roxa, alface, tomate e maionese e fritas '),
+(23, 'Kilburn', 3, '22.90', 'sem_imagem.jpg', 'FilÃƒÂ© mignon grelhado, bacon fatiado, ovo, queijo prato, alface, tomate e maionese no pÃƒÂ£o francÃƒÂªs e fritas'),
+(24, 'Northfields', 5, '12.00', 'sem_imagem.jpg', 'Sorvete de creme com morangos flambados no conhaque'),
+(25, 'Angel', 5, '12.00', 'sem_imagem.jpg', 'MaÃƒÂ§ÃƒÂ£ assada'),
+(26, 'Beckton', 5, '15.00', 'sem_imagem.jpg', 'Brownie com sorvete'),
+(27, 'Tufnell Park', 5, '15.00', 'sem_imagem.jpg', 'Waffle (com sorvete e calda de chocolate ou Nutella) '),
+(28, 'London Bridge', 1, '34.90', 'sem_imagem.jpg', 'Bacalhau assado em bacon com alecrim e batata soute'),
+(29, 'Waterloo', 1, '30.90', 'sem_imagem.jpg', 'FilÃƒÂ© de pescada empanado e frito, acompanhado por legumes refogados ou batatas fritas, servido com molho de mostarda'),
+(30, 'Archway', 1, '20.90', 'sem_imagem.jpg', 'Peito de frango grelhado com salada'),
+(31, 'Brixton', 1, '29.90', 'sem_imagem.jpg', 'FilÃƒÂ© grelhado a moda espanhola (com pÃƒÂ¡prica, pimentÃƒÂ£o vermelho, limÃƒÂ£o, pimenta fresca)'),
+(32, 'Westminster', 1, '26.90', 'sem_imagem.jpg', 'Steak au poivre (filÃƒÂ© mignon ao molho de pimenta)'),
+(33, 'Wimbledon', 1, '29.90', 'sem_imagem.jpg', 'FilÃƒÂ© com molho de cerveja, cebola e batata soute'),
+(34, 'Croxley', 4, '12.90', 'sem_imagem.jpg', 'Caldinho de feijÃƒÂ£o com lascas de alho douradas'),
+(35, 'Richmond', 4, '15.90', 'sem_imagem.jpg', 'Caldo asiÃƒÂ¡tico com frango e noodles (afrodisÃƒÂ­aco com castanhas de caju, sementes e especiarias asiÃƒÂ¡ticas, com gengibre e pimentas frescas)'),
+(36, 'Harlesden', 4, '17.90', 'sem_imagem.jpg', 'Caldo de sereia (peixe, camarÃƒÂ£o, mexilhÃƒÂ£o, lula e siri)'),
+(37, 'Cyprus', 4, '12.90', 'sem_imagem.jpg', 'Creme de ervilha com carne'),
+(38, 'Morden', 4, '12.90', 'sem_imagem.jpg', 'Creme de cebola com schitak'),
+(39, 'Dry Martini', 2, '11.90', 'sem_imagem.jpg', 'Gim, vermute seco'),
+(40, 'Alexander', 2, '10.90', 'sem_imagem.jpg', 'Brandy, creme de cacau, creme de leite'),
+(41, 'Marguerita', 2, '12.90', 'sem_imagem.jpg', 'Tequila, cointreau, suco de limÃƒÂ£o'),
+(42, 'Thor', 2, '10.90', 'sem_imagem.jpg', 'Vodka, licor de coco, licor de chocolate, creme de leite '),
+(43, 'Grasshopper', 2, '12.90', 'sem_imagem.jpg', 'Licor de menta, licor de cacau, creme de leite'),
+(44, 'Caipirinha', 2, '9.90', 'sem_imagem.jpg', 'CachaÃƒÂ§a, frutas '),
+(45, 'CaipirÃƒÂ­ssima', 2, '10.90', 'sem_imagem.jpg', 'Rum, frutas '),
+(46, 'Caipivodka', 2, '10.90', 'sem_imagem.jpg', 'Vodka, frutas '),
+(47, 'CaipisaquÃƒÂª', 2, '10.90', 'sem_imagem.jpg', 'SaquÃƒÂª, frutas'),
+(48, 'Frozzen Morango', 2, '10.90', 'sem_imagem.jpg', 'Frozzen Morango'),
+(49, 'Sexy On The Beach', 6, '13.90', 'sem_imagem.jpg', 'Vodka, licor de pÃƒÂªssego, suco de laranja, grenadine'),
+(50, 'Pina Colada', 6, '11.90', 'sem_imagem.jpg', 'Rum branco, suco de abacaxi, leite de coco'),
+(51, 'Mojito', 6, '11.90', 'sem_imagem.jpg', 'Rum branco, folhas de hortelÃƒÂ£ frescas, suco de limÃƒÂ£o, soda'),
+(52, 'Blue Hawaii', 6, '13.90', 'sem_imagem.jpg', 'Vodka, suco de abacaxi, licor stock de curaÃƒÂ§au blue, soda, grenadine '),
+(53, 'Sweet Woman', 6, '11.90', 'sem_imagem.jpg', 'Vodka, leite condensado, pÃƒÂªssego'),
+(54, 'Kamikaze', 6, '13.90', 'sem_imagem.jpg', 'Vodka, licor stock de curaÃƒÂ§au blue, suco de limÃƒÂ£o, soda, gotas de grenadine'),
+(55, 'Bloody Mary', 6, '11.90', 'sem_imagem.jpg', 'Vodka, suco de tomate, suco de limÃƒÂ£o, gotas de pimenta, gotas de molho inglÃƒÂªs, pimenta do reino '),
+(56, 'Santa Helena', 11, '34.90', 'sem_imagem.jpg', 'Santa Helena'),
+(57, 'Casal Garcia', 11, '41.90', 'sem_imagem.jpg', 'Casal Garcia'),
+(58, 'Casillero Del Diablo', 11, '55.90', 'sem_imagem.jpg', 'Casillero Del Diablo'),
+(59, 'Periquita', 11, '37.90', 'sem_imagem.jpg', 'Vinho Periquita'),
+(60, 'Chandon', 12, '60.00', 'sem_imagem.jpg', 'Chandon'),
+(61, 'Prosecco', 12, '50.00', 'sem_imagem.jpg', 'Prosecco'),
+(62, 'Valle Nevado', 7, '15.90', 'sem_imagem.jpg', 'Licor stock de marula, leite condensado, brandy, chocolate quente'),
+(63, 'Underground Flamejante', 7, '12.90', 'sem_imagem.jpg', 'Tequila, limÃƒÂ£o, cointreau, curaÃƒÂ§au '),
+(64, 'Tequila Caliente', 7, '15.90', 'sem_imagem.jpg', 'Tequila, licor stock de chocolate, leite condensado, cafÃƒÂ© quente, chantilly'),
+(65, 'Smirnoff', 8, '10.90', 'sem_imagem.jpg', 'Smirnoff'),
+(66, 'Stolichnaya', 8, '11.90', 'sem_imagem.jpg', 'Stolichnaya'),
+(67, 'Absolut', 8, '12.90', 'sem_imagem.jpg', 'Absolut'),
+(69, 'Grey Goose', 8, '17.90', 'sem_imagem.jpg', 'Grey Goose'),
+(70, 'Rum', 14, '7.90', 'sem_imagem.jpg', 'Dose de Rum'),
+(71, 'Brandy', 14, '7.90', 'sem_imagem.jpg', 'Dose de Brandy'),
+(72, 'Campari', 14, '8.90', 'sem_imagem.jpg', 'Dose de Campari'),
+(73, 'Absinto', 14, '10.90', 'sem_imagem.jpg', 'Dose de Absinto'),
+(74, 'Big Apple', 14, '9.90', 'sem_imagem.jpg', 'Dose de Big Apple'),
+(75, 'Jose Cuervo Ouro', 10, '12.50', 'sem_imagem.jpg', 'Jose Cuervo Ouro'),
+(76, 'Jose Cuervo Prata', 10, '12.50', 'sem_imagem.jpg', 'Jose Cuervo Prata'),
+(77, 'Johnnie Walker Red Label', 9, '12.90', 'sem_imagem.jpg', 'Johnnie Walker Red Label Dose'),
+(78, 'Johnnie Walker Red Label', 9, '130.00', 'sem_imagem.jpg', 'Johnnie Walker Red Label Garrafa'),
+(79, 'Johnnie Walker Black Label', 9, '15.90', 'sem_imagem.jpg', 'Johnnie Walker Black Label Dose'),
+(80, 'Johnnie Walker Black Label', 9, '200.00', 'sem_imagem.jpg', 'Johnnie Walker Black Label Garrafa'),
+(81, 'Jack DanielÃ¢â‚¬â„¢s', 9, '14.90', 'sem_imagem.jpg', 'Jack DanielÃ¢â‚¬â„¢s'),
+(82, 'BuchananÃ¢â‚¬â„¢s', 9, '16.90', 'sem_imagem.jpg', 'BuchananÃ¢â‚¬â„¢s'),
+(83, 'Chopp caneca', 13, '6.00', 'sem_imagem.jpg', 'Chopp caneca'),
+(84, 'Chopp Garoto 200 ml', 13, '4.00', 'sem_imagem.jpg', 'Chopp Garoto 200 ml'),
+(85, 'Amstel Pulse', 13, '8.00', 'sem_imagem.jpg', 'Long Neck Amstel Pulse'),
+(86, 'Antarctica Pilsen', 13, '5.00', 'sem_imagem.jpg', 'Long Neck Antarctica Pilsen'),
+(87, 'Bohemia Confraria', 13, '6.00', 'sem_imagem.jpg', 'Long Neck Bohemia Confraria'),
+(88, 'Bohemia Pilsen', 13, '5.00', 'sem_imagem.jpg', 'Long Neck Bohemia Pilsen'),
+(89, 'Brahma Liber (Sem Alcool)', 13, '5.00', 'sem_imagem.jpg', 'Long Neck Brahma Liber Sem Alcool'),
+(90, 'Brahma Malzbier', 13, '5.00', 'sem_imagem.jpg', 'Long Neck Brahma Malzbier'),
+(91, 'Budweiser', 13, '6.00', 'sem_imagem.jpg', 'Long Neck Budweiser'),
+(92, 'Caracu', 13, '5.00', 'sem_imagem.jpg', 'Long Neck Caracu'),
+(93, 'Duff', 13, '14.00', 'sem_imagem.jpg', 'Long Neck Duff'),
+(94, 'Heineken', 13, '6.00', 'sem_imagem.jpg', 'Long Neck Heineken'),
+(95, 'Itaipava Premium', 13, '5.00', 'sem_imagem.jpg', 'Long Neck Itaipava Premium'),
+(96, 'Skol Pilsen', 13, '5.00', 'sem_imagem.jpg', 'Long Neck Skol Pilsen'),
+(97, 'Skol Premium', 13, '6.00', 'sem_imagem.jpg', 'Long Neck Skol Premium'),
+(98, 'Stella Artois', 13, '7.00', 'sem_imagem.jpg', 'Long Neck Stella Artols'),
+(99, 'ÃƒÂgua mineral sem gas', 14, '3.00', 'sem_imagem.jpg', 'ÃƒÂgua mineral sem gas'),
+(100, 'Agua Mineral com Gas', 14, '4.00', 'sem_imagem.jpg', 'Agua Mineral com GAs'),
+(101, 'Refrigerante', 14, '4.00', 'sem_imagem.jpg', 'Refrigerante'),
+(102, 'Suco', 14, '5.00', 'sem_imagem.jpg', 'Suco (frutas sob consulta)'),
+(103, 'Red Bull', 14, '12.00', 'sem_imagem.jpg', 'Energetico Red Bull'),
+(104, 'Monster Energy', 14, '11.00', 'sem_imagem.jpg', 'Energetico Monster Energy'),
+(105, 'Agua Tonica', 14, '4.00', 'sem_imagem.jpg', 'Ãgua Tonica'),
+(106, 'Ice Tea', 14, '4.00', 'sem_imagem.jpg', 'Ice Tea'),
+(107, 'Smirnoff Ice', 14, '6.90', 'sem_imagem.jpg', 'Smirnoff Ice');
+
+-- --------------------------------------------------------
+
+-- 
+-- Estrutura da tabela `produto_cats`
+-- 
+
+CREATE TABLE `produto_cats` (
+  `id_cat_produto` int(11) NOT NULL auto_increment,
+  `tipo_produto` varchar(50) NOT NULL,
+  PRIMARY KEY  (`id_cat_produto`)
+) ENGINE=InnoDB  DEFAULT CHARSET=utf8 AUTO_INCREMENT=15 ;
+
+-- 
+-- Extraindo dados da tabela `produto_cats`
+-- 
+
+INSERT INTO `produto_cats` (`id_cat_produto`, `tipo_produto`) VALUES 
+(1, 'Appetizers'),
+(2, 'Short Drinks'),
+(3, 'Sandwiches'),
+(4, 'Soups and Creams'),
+(5, 'Dessert'),
+(6, 'Long Drinks'),
+(7, 'Hot Drinks'),
+(8, 'Vodka'),
+(9, 'Whisky'),
+(10, 'Tequila'),
+(11, 'Wines'),
+(12, 'Sparkling'),
+(13, 'Beers'),
+(14, 'Soft Dinks');
+
+-- --------------------------------------------------------
+
+-- 
+-- Estrutura da tabela `valorentrada`
+-- 
+
+CREATE TABLE `valorentrada` (
+  `id_ent` int(11) NOT NULL auto_increment,
+  `valor` decimal(6,2) NOT NULL,
+  PRIMARY KEY  (`id_ent`)
+) ENGINE=InnoDB  DEFAULT CHARSET=latin1 AUTO_INCREMENT=2 ;
+
+-- 
+-- Extraindo dados da tabela `valorentrada`
+-- 
+
+INSERT INTO `valorentrada` (`id_ent`, `valor`) VALUES 
+(1, '0.00');
